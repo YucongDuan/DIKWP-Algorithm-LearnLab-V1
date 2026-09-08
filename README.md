@@ -1,5 +1,7 @@
 # DIKWP Algorithm LearnLab V1
 
+Created by Yucong Duan (段玉聪).
+
 A standalone, offline-first reference prototype for learning algorithms through problem modeling, state tracing, correctness, complexity, implementation, testing, counterexamples, experiments, and transfer.
 
 ## Proposed Chinese name
